@@ -1,4 +1,4 @@
-# Inno Setup script for StudyTime
+; Inno Setup script for StudyTime
 #define MyAppName "StudyTime"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "StudyTime"
